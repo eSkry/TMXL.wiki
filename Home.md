@@ -1,1 +1,3 @@
-Welcome to the TMX-Loader-TME wiki!
+# Welcome to the TMX-Loader-TME wiki!
+
+Здесь вы найдете информацию о том как пользоваться данным загрузчиком.
